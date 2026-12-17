@@ -32,3 +32,22 @@ lerna-debug.log*
 *.njsproj
 *.sln
 *.sw?
+
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.coverage
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local databases
+*.sqlite3
+*.db

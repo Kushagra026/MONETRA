@@ -1,0 +1,1 @@
+﻿"""MONETRA FastAPI application package."""
